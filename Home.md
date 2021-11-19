@@ -8,7 +8,6 @@ Wij hebben in deze fase individueel schetsen gemaakt zowel op papier als digitaa
 
 ###  Papieren schetsen campagne website:
 
- 
 ## ⚒️ Bouwen 
 
 ## 🖥️ Integreren 
