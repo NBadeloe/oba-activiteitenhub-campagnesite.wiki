@@ -1,12 +1,12 @@
 Welcome to the oba-activiteitenhub-campagnesite wiki!
 
-## Analyseren 
+## 🔬Analyseren 
 
-## Ontwerpen
+## ✏️Ontwerpen
 
-## Bouwen 
+## ⚒️ Bouwen 
 
-## Integreren 
+## 🖥️ Integreren 
 
-## Testen 
+## ✅Testen 
 
