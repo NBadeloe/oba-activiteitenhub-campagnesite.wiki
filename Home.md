@@ -16,6 +16,8 @@ We hebben bij het schetsen rekening gehouden met de bevindingen die wij tijdens 
 Deze schetsen zijn gemaakt door Shauri:
 
 ![](https://raw.githubusercontent.com/NBadeloe/oba-activiteitenhub-campagnesite/main/docs/image6.jpeg)
+![](https://raw.githubusercontent.com/NBadeloe/oba-activiteitenhub-campagnesite/main/docs/image4.jpeg)
+![](https://raw.githubusercontent.com/NBadeloe/oba-activiteitenhub-campagnesite/main/docs/image4.jpeg)
 
 ### Digitale schetsen campagne website:
 
